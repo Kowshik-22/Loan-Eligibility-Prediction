@@ -1,0 +1,11 @@
+Gender,Married,Dependents,Education,Self_Employed,ApplicantIncome,LoanAmount,Credit_History,Loan_Status
+Male,Yes,0,Graduate,No,5849,128,1,Approved
+Female,No,1,Graduate,No,4583,128,1,Approved
+Male,Yes,2,Graduate,Yes,3000,66,1,Approved
+Male,Yes,0,Not Graduate,No,2583,120,1,Rejected
+Female,No,0,Graduate,No,6000,141,1,Approved
+Male,Yes,3,Graduate,No,5417,267,0,Rejected
+Male,Yes,1,Graduate,Yes,2333,95,1,Approved
+Female,No,2,Graduate,No,4000,110,1,Approved
+Male,Yes,0,Graduate,No,8000,200,1,Approved
+Male,No,0,Not Graduate,No,2000,70,0,Rejected
